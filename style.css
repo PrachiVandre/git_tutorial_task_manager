@@ -1,5 +1,9 @@
 h1{
     font-size: 20px;
+    background-color: red;
     font-weight: bold;
     color:orange;
+}
+body{
+    background-color: pink;
 }
