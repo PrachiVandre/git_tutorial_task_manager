@@ -1,5 +1,19 @@
 h1{
     font-size: 20px;
+    background-color: red;
     font-weight: bold;
     color:orange;
+}
+body{
+    background-color: pink;
+}
+button{
+    background-color: blue;
+}
+button:hover{
+    background-color: aqua;
+}
+.delete{
+    background-color: red;
+    color:#fff;
 }
