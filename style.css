@@ -13,3 +13,7 @@ button{
 button:hover{
     background-color: aqua;
 }
+.delete{
+    background-color: red;
+    color:#fff;
+}
